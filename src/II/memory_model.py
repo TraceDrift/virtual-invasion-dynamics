@@ -173,7 +173,7 @@ def main():
         'value': str(scr_best), 'decimal': float(scr_best),
         'optimizer_count': len(scr_opt)}
     assert exact['three_step']['current']['value'] == '21/32'
-    assert exact['three_step']['memo'+'ry']['value'] == '43/64'
+    assert exact['three_step']['memory']['value'] == '43/64'
     assert scr_best == Fraction(21, 32)
 
     # Initial-resource finite-horizon viability sets.
