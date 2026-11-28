@@ -13,10 +13,6 @@ url: 'https://github.com/TraceDrift/virtual-invasion-dynamics'
 license: MIT
 version: 4.0
 date-released: '2026-11-28'
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.23378651
-    description: VID 3.0 Zenodo record (theory lineage)
 abstract: >-
   Companion computation and verification source code for VID 4.0: nine
   connected finite models (viability, memory, organizational closure, safe

@@ -2,7 +2,7 @@
 
 **Virtual Invasion Dynamics (VID)** is reorganized in version 4.0 as a self-contained hierarchy of finite, auditable models, rather than a single unrestricted ontology. This repository hosts the companion computation and verification source code for the VID 4.0 preprint.
 
-> **Preprint:** VID 4.0, 28 November 2026 — manuscript source in this repository's release packages; arXiv link to be added upon announcement.
+> **Preprint:** VID 4.0, 28 November 2026 — the preprint PDF and LaTeX manuscript source are distributed separately from this code repository; arXiv link and software DOI to be added upon release.
 > **Theory lineage:** VID 3.0 on [Zenodo (DOI: 10.5281/zenodo.23378651)](https://doi.org/10.5281/zenodo.23378651) · [v1.2 (DOI: 10.5281/zenodo.22769690)](https://doi.org/10.5281/zenodo.22769690) · [v0.1 (DOI: 10.5281/zenodo.22699686)](https://doi.org/10.5281/zenodo.22699686)
 > **Earlier framework versions:** v2.0 README preserved in git history; see `CHANGELOG.md`.
 
@@ -38,7 +38,7 @@ Nine connected modules establish: a three-state viability kernel and causal info
 └── vid_core.py          # LEGACY v0.1 local dynamics demo (historical reference only)
 ```
 
-**Saved verification outputs** (exact-verification JSON, acceptance CSVs, Monte Carlo tables, figures) are not committed to git — they ship with the preprint's release packages and are fully regenerable:
+**Saved verification outputs** (exact-verification JSON, acceptance CSVs, Monte Carlo tables, figures) are not committed to git — they ship with the separately distributed VID 4.0 computation-and-verification package and are fully regenerable:
 
 ```bash
 python3 -m pip install -r requirements.txt
@@ -54,7 +54,7 @@ Seeds are fixed (`20261127`–`20261129`), `PYTHONHASHSEED=0` is set by the runn
 1. Numerical claims accepted as theorems come from exact rational recursion or independent enumeration; Monte Carlo is an implementation diagnostic only.
 2. Saved Monte Carlo acceptance rule is the predeclared $|z| < 4.2$ per case; estimates, standard errors, and $z$ are stored together.
 3. Long-horizon figures use double-precision display of the same recursions beyond the exact range; permanent limits come from analytic fixed points.
-4. Module VIII calibration $(s,\rho)=(3/4,7/8)$ and module IX route-induced $(s_0,s_1)=(1/2,3/4)$, $(\rho_0,\rho_1)=(1/2,3/4)$ are two explicitly parallel local calibrations — neither overrides the other.
+4. Module VIII uses $s=(1/2,3/4)$, $\rho=(1/2,7/9)$; module IX uses route-induced $s=(1/2,3/4)$, $\rho=(1/2,3/4)$. These are two explicitly parallel local calibrations — neither overrides the other.
 5. Module IX is a constructive realization, not a unique derivation of biological reproduction.
 6. Literature search records, v3.0 candidate mathematical structures, and uploaded images are not part of the computational proof chain.
 
