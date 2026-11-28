@@ -156,8 +156,7 @@ def main():
             for en,pe in env_next(e,p):rec(rn,cn,mn,en,t+1,weight*pe)
         rec(3,1,1,B,0,Fraction(1))
         return total
-    for name,kwargs in (('full',{}),('delete_M_to_C',{'repair_m_to_c'
-:False}),('delete_C_to_M',{'produce_c_to_m':False})):
+    for name,kwargs in (('full',{}),('delete_M_to_C',{'repair_m_to_c':False}),('delete_C_to_M',{'produce_c_to_m':False})):
         assert path_enumerate(10,kwargs)==curves[name][10]
 
     # Independent Monte Carlo for the two ablations.
