@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: >-
+  VID 4.0: Provable Closure in Finite Cognitive-Organizational-Lineage
+  Systems — computation and verification source code
+message: >-
+  If you use this software, please cite it using the metadata from this file.
+type: software
+authors:
+  - family-names: Drift
+    given-names: Trace
+repository-code: 'https://github.com/TraceDrift/virtual-invasion-dynamics'
+url: 'https://github.com/TraceDrift/virtual-invasion-dynamics'
+license: MIT
+version: 4.0
+date-released: '2026-11-28'
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23378651
+    description: VID 3.0 Zenodo record (theory lineage)
+abstract: >-
+  Companion computation and verification source code for VID 4.0: nine
+  connected finite models (viability, memory, organizational closure, safe
+  learning, lineage branching, cognition-organization shielding, heredity,
+  bidirectional cross-generational feedback, constructive reproductive
+  microphysics) with exact rational verification, independent enumeration,
+  structural ablation, and Monte Carlo diagnostics.

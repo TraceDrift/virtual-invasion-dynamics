@@ -2,6 +2,32 @@
 
 All notable changes to the Virtual Invasion Dynamics framework.
 
+## [v4.0] — 2026-11-28
+
+### Theory (complete reorganization as finite provable closure)
+- **Added** Module I: three-state viability kernel; alignment (not action frequency) as causal control; $S_{\mathrm{scr}}(2)=5/9$
+- **Added** Module II: exact finite-horizon value of one-step memory $\Delta_3=\varepsilon^2(1-p)^2$; history-scramble intervention (stored causality vs. stored symbols)
+- **Added** Module III: seven-state organizational kernel; $M\to C$ and $C\to M$ regeneration relations with deletion-collapse necessity proofs
+- **Added** Module IV: shielded learning with zero death; joint-success analysis of unsafe learning
+- **Added** Module V: branching-law separation of growth, survival, and innovation; extinction fixed point; finite innovation bound $D_n \le 4$
+- **Added** Module VI: cognition–organization unification; shielded-veto safety with cognitive sampling gains
+- **Added** Module VII: heredity of four organizational states; developmental protocols (H-first vs. B-first) with distinct lineage laws ($80/147$ vs. $2/3$)
+- **Added** Module VIII: bidirectional cognition↔lineage feedback; coexisting subcritical ($11/12$) and supercritical ($13/12$) branches; proof that no fixed-parameter marginalization reproduces both
+- **Added** Module IX: constructive reproductive microphysics; route-induced $(s_0,s_1)=(\rho_0,\rho_1)=(1/2,3/4)$; environment and growth thresholds coincide at $a=4/5$; multipliers $31/32$ vs. $33/32$
+
+### Verification protocol (new discipline)
+- Exact rational recursions (Fraction/float dual precision) with independent enumeration audit trails
+- Structural ablation (each necessity claim paired with a deletion-collapse check)
+- Monte Carlo only as implementation diagnostic; predeclared $|z|<4.2$ acceptance with stored estimates, standard errors, and $z$ scores
+- Five-category evidence discipline (definition / theorem / computation / simulation / interpretation) with explicit non-claims ledger
+- Fixed random seeds (20261127–20261129), `PYTHONHASHSEED=0`, relative output paths only
+
+### Repository
+- Replaced single-file demo layout with `src/I`–`src/IX` module tree + unified `run_all.py` runner
+- `vid_core.py` (v0.1) preserved untouched at root as historical reference
+- Added MIT `LICENSE` and `CITATION.cff`; added `SHA256SUMS.txt` integrity manifest
+- v2.0 README and changelog entries preserved in git history
+
 ## [v2.0] — 2026-10-15
 
 ### Theory
